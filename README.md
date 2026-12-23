@@ -1,32 +1,35 @@
 # Francisco Álvarez Varas
 
-Hi, I'm Francisco. I live in Valencia, Spain. I worked in digital marketing and SEO for three years, and I'm now moving into data engineering. I finished a master's in Big Data & Cloud at EDEM in 2026, and I'm still learning.
+I work with data and I'm looking for a data analyst role, in Valencia or remote.
 
-Most of what I'm happiest with here was built with classmates.
+I come from marketing, where I used BigQuery and Looker Studio to analyse campaign and e-commerce data. In 2026 I finished a master's in Big Data & Cloud at EDEM. I'm still learning.
 
-## Built with classmates
+**Experience**
 
-- **[CloudRISK](https://github.com/alvarogimenezc/DATA-PROJECT-2-EDEM)**: a Risk-style game on a map of Valencia where your steps become armies. I worked mainly on the backend, Terraform and the bot simulator.
-  With [@alvarogimenezc](https://github.com/alvarogimenezc), [@RicardoEdreiraPenas](https://github.com/RicardoEdreiraPenas), [@MarthaSegura98](https://github.com/MarthaSegura98) and [@Noelia02](https://github.com/Noelia02).
-- **[Valencia air quality monitor](https://github.com/SergioM-prog/Data-Project-1-Calidad-del-aire)**: collects and displays the city's air quality data. I worked on the dbt models, the Grafana setup and the documentation.
-  With [@SergioM-prog](https://github.com/SergioM-prog), [@MarthaSegura98](https://github.com/MarthaSegura98), [@elmafo99](https://github.com/elmafo99) and [@pablosanchezalcaraz11](https://github.com/pablosanchezalcaraz11).
-- **[EDEM Student Hub](https://github.com/celiiasarrio/DataIAProject_3)**: a virtual campus with an AI assistant, made for a hackathon. My part was small; most of the work is my teammates'.
-  With [@celiiasarrio](https://github.com/celiiasarrio), [@javilopez0204](https://github.com/javilopez0204), [@jorgitogh](https://github.com/jorgitogh) and [@felixortuno](https://github.com/felixortuno).
-- **Employee churn pipeline**: our master's thesis, in a team of five. I worked on data ingestion and the first modelling layers in BigQuery.
+- Marketing Specialist, Elite Sports 17 (2024–2025): marketing data analysis with BigQuery and Looker Studio.
+- SEO/CRO Specialist, Grow Barato (2023–2024): organic search, conversion and data analysis.
+- SEO/SEM Assistant, RANKTOP (2022): SEO audits and campaign metrics.
+- Marketing Research Specialist, Porvenir (2020–2021): data collection, statistics and reports.
 
-## On my own
+**Education**
 
-- **[SQL_PRACTICE](https://github.com/FranciscoAlvarezVaras/SQL_PRACTICE)**: SQL and MongoDB guides with solved exercises, from my studies.
-- **[PYTHON_PRACTICE](https://github.com/FranciscoAlvarezVaras/PYTHON_PRACTICE)**: Python guides and exercises, also from my studies.
-- **[portafolio](https://github.com/FranciscoAlvarezVaras/portafolio)**: the code of my personal website.
-- **[WalkRisk](https://github.com/FranciscoAlvarezVaras/WalkRisk)**: an idea for continuing CloudRISK. Only the design for now, no code yet.
+- Master's in Big Data & Cloud, EDEM (2025–2026)
+- Data Science & Machine Learning bootcamp, 4Geeks Academy (2026)
+- Master's in Neuromarketing, UNIR (2020–2021)
+- Degree in Business Administration and Finance, Universidad Nueva Esparta (2015–2019)
 
-## What I've been working with
+**With classmates**
 
-Python, SQL, BigQuery, dbt, Terraform, Docker and FastAPI. I'm currently studying for the Google Cloud certifications.
+- [Valencia air quality](https://github.com/SergioM-prog/Data-Project-1-Calidad-del-aire): I worked on the dbt models, Grafana and documentation.
+- [CloudRISK](https://github.com/alvarogimenezc/DATA-PROJECT-2-EDEM): I worked mainly on the backend and Terraform.
 
-## Contact
+**Practice**
+
+- [SQL](https://github.com/FranciscoAlvarezVaras/SQL_PRACTICE) and [Python](https://github.com/FranciscoAlvarezVaras/PYTHON_PRACTICE)
+- [Exploring data with SQL](https://github.com/FranciscoAlvarezVaras/exploratory-sql-analysis-project)
+- [Cleaning data with pandas](https://github.com/FranciscoAlvarezVaras/data-clean-up-pandas-for-beginners-project)
+- [Charts with Matplotlib and Seaborn](https://github.com/FranciscoAlvarezVaras/visualization-exercises-with-matplot-and-seaborn)
+
+Spanish (native) and English (professional).
 
 [Website](https://www.franciscoalvarez.dev/en/) · [LinkedIn](https://www.linkedin.com/in/frankalvarezv/) · [Email](mailto:francisco92varas@gmail.com)
-
-I'm looking for work in Valencia or remote. If you see something here that could be done better, I'd be glad to hear it.
