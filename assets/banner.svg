@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" role="img" aria-label="Francisco Álvarez Varas, data engineering, Valencia. Data moving from sources through ingestion and modelling to a dashboard.">
+  <style>
+    text{font-family:'Segoe UI',Helvetica,Arial,sans-serif}
+    .l{fill:#c9c6dc;font-size:17px;text-anchor:middle}
+    .i{fill:none;stroke:#faf9f5;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+    .bar{transform-box:fill-box;transform-origin:bottom;animation:g 4s ease-in-out infinite}
+    .b2{animation-delay:-1.3s}.b3{animation-delay:-2.6s}
+    @keyframes g{0%,100%{transform:scaleY(.55)}50%{transform:scaleY(1)}}
+    @media (prefers-reduced-motion:reduce){.bar{animation:none}.dots{display:none}}
+  </style>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1E1B4B"/><stop offset="1" stop-color="#4a0a2a"/></linearGradient>
+    <path id="p" d="M190 238H1010"/>
+  </defs>
+  <rect width="1200" height="340" rx="18" fill="url(#bg)"/>
+  <text x="600" y="82" text-anchor="middle" fill="#faf9f5" font-size="46" font-weight="700">Francisco Álvarez Varas</text>
+  <text x="600" y="122" text-anchor="middle" fill="#6ee7b7" font-size="22">Data engineering · Valencia, Spain</text>
+  <use href="#p" stroke="#faf9f5" stroke-opacity=".28" stroke-width="3" stroke-dasharray="2 10" stroke-linecap="round"/>
+  <g class="dots" fill="#10B981">
+    <circle r="6"><animateMotion dur="7s" repeatCount="indefinite"><mpath href="#p"/></animateMotion></circle>
+    <circle r="6"><animateMotion dur="7s" begin="-1.4s" repeatCount="indefinite"><mpath href="#p"/></animateMotion></circle>
+    <circle r="6"><animateMotion dur="7s" begin="-2.8s" repeatCount="indefinite"><mpath href="#p"/></animateMotion></circle>
+    <circle r="6"><animateMotion dur="7s" begin="-4.2s" repeatCount="indefinite"><mpath href="#p"/></animateMotion></circle>
+    <circle r="6"><animateMotion dur="7s" begin="-5.6s" repeatCount="indefinite"><mpath href="#p"/></animateMotion></circle>
+  </g>
+  <g fill="#2a2660" stroke="#10B981" stroke-width="2">
+    <circle cx="190" cy="238" r="40"/><circle cx="463" cy="238" r="40"/><circle cx="737" cy="238" r="40"/><circle cx="1010" cy="238" r="40"/>
+  </g>
+  <g class="i"><ellipse cx="190" cy="225" rx="16" ry="6"/><path d="M174 225v26c0 8 32 8 32 0v-26M174 238c0 8 32 8 32 0"/></g>
+  <g class="i"><path d="M463 220v28M452 238l11 11 11-11M447 257h32"/></g>
+  <g class="i"><path d="M737 220l19 10-19 10-19-10zM718 239l19 10 19-10M718 248l19 10 19-10"/></g>
+  <g fill="#faf9f5"><rect class="bar" x="993" y="234" width="8" height="20" rx="2"/><rect class="bar b2" x="1006" y="222" width="8" height="32" rx="2"/><rect class="bar b3" x="1019" y="228" width="8" height="26" rx="2"/></g>
+  <text class="l" x="190" y="306">Sources</text><text class="l" x="463" y="306">Ingest</text><text class="l" x="737" y="306">Model</text><text class="l" x="1010" y="306">Dashboard</text>
+</svg>
